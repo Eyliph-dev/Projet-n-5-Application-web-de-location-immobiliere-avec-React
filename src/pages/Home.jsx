@@ -1,5 +1,8 @@
 import Banner from '../components/Banner'
 import homePageBanner from '../assets/img-home-page-banner.jpg'
+import Card from '../components/Card'
+import './Home.scss'
+import logements from '../data/logements.json'
 
 function Home() {
   return (
@@ -10,6 +13,19 @@ function Home() {
         alt="Côte de l'ouest des États-Unis"
         overlay={0.6}
       />
+      <section>
+        <ul className="home__cards-list">
+          {logements.map((logement) => (
+            <li key={logement.id}>
+              <Card
+                id={logement.id}
+                title={logement.title}
+                cover={logement.cover}
+              />
+            </li>
+          ))}
+        </ul>
+      </section>
     </div>
   )
 }
