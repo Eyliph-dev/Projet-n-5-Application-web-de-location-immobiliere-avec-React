@@ -1,5 +1,5 @@
-import { NavLink } from "react-router-dom";
-import logo from "../assets/logo.png";
+import { NavLink } from 'react-router-dom'
+import logo from '../assets/logo.png'
 
 function Header() {
   return (
@@ -10,7 +10,7 @@ function Header() {
         <NavLink to="/a-propos">A propos</NavLink>
       </nav>
     </header>
-  );
+  )
 }
 
-export default Header;
+export default Header
