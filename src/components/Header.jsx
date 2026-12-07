@@ -1,16 +1,21 @@
-import { NavLink } from "react-router-dom";
-import logo from "../assets/logo.png";
+import { NavLink } from 'react-router-dom'
+import logo from '../assets/logo.svg'
+import './Header.scss'
 
 function Header() {
   return (
-    <header>
-      <img src={logo} alt="Logo Kasa" />
-      <nav>
-        <NavLink to="/">Accueil</NavLink>
-        <NavLink to="/a-propos">A propos</NavLink>
+    <header className="header">
+      <img className="header__logo" src={logo} alt="Logo Kasa" />
+      <nav className="header__nav">
+        <NavLink className="header__nav-link" to="/">
+          Accueil
+        </NavLink>
+        <NavLink className="header__nav-link" to="/a-propos">
+          A propos
+        </NavLink>
       </nav>
     </header>
-  );
+  )
 }
 
-export default Header;
+export default Header

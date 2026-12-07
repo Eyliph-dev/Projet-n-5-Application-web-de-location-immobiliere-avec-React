@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter as Router } from 'react-router-dom'
-import './index.css'
+import './styles/main.scss'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
@@ -11,4 +11,3 @@ createRoot(document.getElementById('root')).render(
     </Router>
   </StrictMode>,
 )
-

@@ -1,10 +1,10 @@
-import { Routes, Route } from "react-router-dom"
-import Home from "./pages/Home.jsx"
-import LogementDetail from "./pages/LogementDetail.jsx"
-import About from "./pages/About.jsx"
-import ErrorPage from "./pages/ErrorPage.jsx"
-import Header from "./components/Header.jsx"
-import Footer from "./components/Footer.jsx"
+import { Routes, Route } from 'react-router-dom'
+import Home from './pages/Home.jsx'
+import LogementDetail from './pages/LogementDetail.jsx'
+import About from './pages/About.jsx'
+import ErrorPage from './pages/ErrorPage.jsx'
+import Header from './components/Header.jsx'
+import Footer from './components/Footer.jsx'
 
 function App() {
   return (
@@ -23,4 +23,4 @@ function App() {
   )
 }
 
-export default App;
+export default App

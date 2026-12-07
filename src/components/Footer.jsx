@@ -1,12 +1,13 @@
-import logo from "../assets/logo.png";
+import logoFooter from '../assets/logo-white.svg'
+import './Footer.scss'
 
 function Footer() {
   return (
-    <footer>
-      <img src={logo} alt="Logo Kasa" />
-      <p>© 2020 Kasa. All rights reserved</p>
+    <footer className="footer">
+      <img className="footer__logo" src={logoFooter} alt="Logo Kasa" />
+      <p className="footer__copyright">© 2020 Kasa. All rights reserved</p>
     </footer>
-  );
+  )
 }
 
-export default Footer;
+export default Footer
