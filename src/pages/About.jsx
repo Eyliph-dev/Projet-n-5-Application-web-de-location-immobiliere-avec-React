@@ -1,8 +1,14 @@
+import aboutBanner from '../assets/img-about-banner.jpg'
+import Banner from '../components/Banner'
+
 function About() {
   return (
-    <div className="about">
-      <h1>À propos</h1>
-      <p>Bienvenue sur notre site !</p>
+    <div>
+      <Banner
+        image={aboutBanner}
+        alt="Parc national de Kluane, Yukon, Canada"
+        overlay={0.3}
+      />
     </div>
   )
 }
