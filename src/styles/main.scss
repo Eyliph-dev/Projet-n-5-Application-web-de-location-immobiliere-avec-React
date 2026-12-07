@@ -9,8 +9,15 @@ body {
 
 main {
   padding: 20px;
+  flex-grow: 1;
 
   @media (min-width: $breakpoint-desktop) {
     padding: 0 100px;
   }
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }

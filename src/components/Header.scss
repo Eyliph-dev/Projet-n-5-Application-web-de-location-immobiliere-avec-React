@@ -40,7 +40,7 @@
     text-decoration: underline;
   }
 
-  @media (min-width: 768px) {
+  @media (min-width: $breakpoint-desktop) {
     text-transform: none;
     font-size: 24px;
   }
