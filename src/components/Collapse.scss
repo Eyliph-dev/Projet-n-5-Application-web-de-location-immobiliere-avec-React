@@ -17,6 +17,13 @@
     font-size: 13px;
   }
 
+  &__toggle {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+
   &__icon {
     display: block;
     width: 16px;
