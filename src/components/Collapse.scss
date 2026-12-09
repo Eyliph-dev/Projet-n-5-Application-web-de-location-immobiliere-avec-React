@@ -1,0 +1,51 @@
+@use '../styles/variables' as *;
+
+.collapse {
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: $color-primary;
+    color: white;
+
+    border-radius: 5px;
+    padding: 5px 10px;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 13px;
+  }
+
+  &__icon {
+    display: block;
+    width: 16px;
+    height: 16px;
+  }
+
+  &__content {
+    padding: 10px;
+    background-color: #f6f6f6;
+    border-radius: 0 0 5px 5px;
+    font-size: 13px;
+  }
+
+  @media (min-width: $breakpoint-desktop) {
+    &__header {
+      padding: 10px 15px;
+    }
+
+    &__title {
+      font-size: 24px;
+    }
+
+    &__icon {
+      width: 24px;
+      height: 24px;
+    }
+
+    &__content {
+      font-size: 24px;
+    }
+  }
+}

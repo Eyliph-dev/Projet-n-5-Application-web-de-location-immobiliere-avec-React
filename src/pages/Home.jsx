@@ -12,8 +12,9 @@ function Home() {
         text="Chez vous, partout et ailleurs"
         alt="Côte de l'ouest des États-Unis"
         overlay={0.6}
+        shadow={true}
       />
-      <section>
+      <section className="home__cards">
         <ul className="home__cards-list">
           {logements.map((logement) => (
             <li key={logement.id}>
