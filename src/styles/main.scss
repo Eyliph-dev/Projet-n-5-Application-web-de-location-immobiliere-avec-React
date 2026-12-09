@@ -1,5 +1,11 @@
 @use 'variables' as *;
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   font-family: $font-main;
   background-color: #ffffff;
@@ -8,11 +14,11 @@ body {
 }
 
 main {
-  padding: 0 20px 20px;
+  padding: 0 20px;
   flex-grow: 1;
 
   @media (min-width: $breakpoint-desktop) {
-    padding: 0 100px 50px;
+    padding: 0 100px;
   }
 }
 
@@ -20,4 +26,16 @@ main {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

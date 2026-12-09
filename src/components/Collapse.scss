@@ -1,0 +1,76 @@
+@use '../styles/variables' as *;
+
+.collapse {
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: $color-primary;
+    color: white;
+
+    border-radius: 5px;
+    padding: 5px 10px;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 13px;
+  }
+
+  &__toggle {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+
+  &__icon {
+    display: block;
+    width: 16px;
+    height: 16px;
+    transition: transform 300ms ease;
+
+    &--open {
+      transform: rotate(-180deg);
+    }
+  }
+
+  &__content {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition:
+      grid-template-rows 300ms ease,
+      padding 300ms ease;
+    background-color: #f6f6f6;
+    border-radius: 0 0 5px 5px;
+    font-size: 10px;
+
+    &--open {
+      grid-template-rows: 1fr;
+      padding: 10px;
+    }
+  }
+
+  &__inner {
+    overflow: hidden;
+  }
+
+  @media (min-width: $breakpoint-desktop) {
+    &__header {
+      padding: 10px 15px;
+    }
+
+    &__title {
+      font-size: 24px;
+    }
+
+    &__icon {
+      width: 24px;
+      height: 24px;
+    }
+
+    &__content {
+      font-size: 18px;
+    }
+  }
+}
