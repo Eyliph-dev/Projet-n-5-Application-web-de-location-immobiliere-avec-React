@@ -28,13 +28,31 @@
     display: block;
     width: 16px;
     height: 16px;
+    transition: transform 300ms ease;
+
+    &--open {
+      transform: rotate(-180deg);
+    }
   }
 
   &__content {
-    padding: 10px;
+    display: grid;
+    grid-template-rows: 0fr;
+    transition:
+      grid-template-rows 300ms ease,
+      padding 300ms ease;
     background-color: #f6f6f6;
     border-radius: 0 0 5px 5px;
-    font-size: 13px;
+    font-size: 10px;
+
+    &--open {
+      grid-template-rows: 1fr;
+      padding: 10px;
+    }
+  }
+
+  &__inner {
+    overflow: hidden;
   }
 
   @media (min-width: $breakpoint-desktop) {
@@ -52,7 +70,7 @@
     }
 
     &__content {
-      font-size: 24px;
+      font-size: 18px;
     }
   }
 }

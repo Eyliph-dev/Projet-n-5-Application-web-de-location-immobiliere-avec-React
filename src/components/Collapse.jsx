@@ -1,6 +1,5 @@
 import './Collapse.scss'
-import arrowOpen from '../assets/arrow-open.svg'
-import arrowClosed from '../assets/arrow-closed.svg'
+import arrowCollapse from '../assets/arrow-collapse.svg'
 import { useState } from 'react'
 
 function Collapse({ title, content }) {
@@ -13,15 +12,27 @@ function Collapse({ title, content }) {
           className="collapse__toggle"
           type="button"
           onClick={() => setIsOpen(!isOpen)}
+          aria-expanded={isOpen}
         >
           <img
-            className="collapse__icon"
-            src={isOpen ? arrowOpen : arrowClosed}
+            className={
+              isOpen ? 'collapse__icon collapse__icon--open' : 'collapse__icon'
+            }
+            src={arrowCollapse}
             alt={isOpen ? 'Fermer' : 'Ouvrir'}
           />
         </button>
       </div>
-      {isOpen && <div className="collapse__content">{content}</div>}
+      <div
+        className={
+          isOpen
+            ? 'collapse__content collapse__content--open'
+            : 'collapse__content'
+        }
+        inert={!isOpen}
+      >
+        <div className="collapse__inner">{content}</div>
+      </div>
     </div>
   )
 }
