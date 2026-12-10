@@ -36,7 +36,11 @@ function Slideshow({ pictures, title }) {
             className="slideshow__arrow slideshow__arrow--previous"
             onClick={goToPrevious}
           >
-            <img src={arrowBackward} alt="Image précédente" />
+            <img
+              className="slideshow__arrow-icon"
+              src={arrowBackward}
+              alt="Image précédente"
+            />
           </button>
           <span className="slideshow__counter">
             {index + 1}/{pictures.length}
@@ -46,7 +50,11 @@ function Slideshow({ pictures, title }) {
             className="slideshow__arrow slideshow__arrow--next"
             onClick={goToNext}
           >
-            <img src={arrowForward} alt="Image suivante" />
+            <img
+              className="slideshow__arrow-icon"
+              src={arrowForward}
+              alt="Image suivante"
+            />
           </button>
         </>
       )}

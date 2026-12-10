@@ -13,7 +13,9 @@ function LogementDetail() {
 
   return (
     <div className="logement-detail">
-      <h1>Détail du logement : {logement.title}</h1>
+      <h1 className="visually-hidden">
+        Détails du logement : {logement.title}
+      </h1>
       <Slideshow pictures={logement.pictures} title={logement.title} />
     </div>
   )
