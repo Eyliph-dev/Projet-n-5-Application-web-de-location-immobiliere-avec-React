@@ -1,11 +1,16 @@
 import { Link } from 'react-router-dom'
+import './ErrorPage.scss'
 
 function ErrorPage() {
   return (
     <div className="error">
-      <h1>404</h1>
-      <p>Oups! La page que vous demandez n'existe pas.</p>
-      <Link to="/">Retourner sur la page d'accueil</Link>
+      <h1 className="error__code">404</h1>
+      <p className="error__message">
+        Oups! La page que vous demandez n'existe pas.
+      </p>
+      <Link className="error__link" to="/">
+        Retourner sur la page d'accueil
+      </Link>
     </div>
   )
 }
