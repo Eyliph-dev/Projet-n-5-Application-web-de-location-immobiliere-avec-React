@@ -1,4 +1,6 @@
+import Slideshow from '../components/Slideshow'
 import logements from '../data/logements.json'
+import './LogementDetail.scss'
 import { useParams, Navigate } from 'react-router-dom'
 
 function LogementDetail() {
@@ -12,7 +14,7 @@ function LogementDetail() {
   return (
     <div className="logement-detail">
       <h1>Détail du logement : {logement.title}</h1>
-      <p>Contenu du détail du logement</p>
+      <Slideshow pictures={logement.pictures} title={logement.title} />
     </div>
   )
 }
