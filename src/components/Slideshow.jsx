@@ -23,12 +23,20 @@ function Slideshow({ pictures, title }) {
 
   return (
     <div className="slideshow">
-      <img
-        className="slideshow__image"
-        src={pictures[index]}
-        alt={`${title}, photo ${index + 1} sur ${pictures.length}`}
-      />
-
+      <div
+        className="slideshow__track"
+        style={{ transform: `translateX(${-100 * index}%)` }}
+      >
+        {pictures.map((picture, i) => (
+          <img
+            key={picture}
+            className="slideshow__image"
+            aria-hidden={i !== index}
+            src={picture}
+            alt={`${title}, photo ${i + 1} sur ${pictures.length}`}
+          />
+        ))}
+      </div>
       {pictures.length > 1 && (
         <>
           <button
