@@ -16,6 +16,7 @@ body {
 main {
   padding: 0 20px;
   flex-grow: 1;
+  line-height: 1.426;
 
   @media (min-width: $breakpoint-desktop) {
     padding: 0 100px;
