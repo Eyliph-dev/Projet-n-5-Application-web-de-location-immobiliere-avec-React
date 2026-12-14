@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import LogementDetail from './pages/LogementDetail.jsx'
 import About from './pages/About.jsx'
@@ -8,7 +8,7 @@ import Footer from './components/Footer.jsx'
 
 function App() {
   return (
-    <>
+    <Router>
       <Header />
       <main>
         <Routes>
@@ -19,7 +19,7 @@ function App() {
         </Routes>
       </main>
       <Footer />
-    </>
+    </Router>
   )
 }
 
