@@ -1,17 +1,22 @@
 import Slideshow from '../components/Slideshow'
-import logements from '../data/logements.json'
 import Collapse from '../components/Collapse'
 import './LogementDetail.scss'
 import { useParams, Navigate } from 'react-router-dom'
 import starInactive from '../assets/star-inactive.svg'
 import starActive from '../assets/star-active.svg'
+import { useLogement } from '../hooks/useLogement'
 
 const STARS = [1, 2, 3, 4, 5]
 
 function LogementDetail() {
   const { id } = useParams()
-  const logement = logements.find((item) => item.id === id)
-  if (!logement) {
+  const { logement, isLoading, hasError } = useLogement(id)
+
+  if (isLoading) {
+    return <p>Chargement du logement…</p>
+  }
+
+  if (hasError) {
     return <Navigate to="/404" replace />
   }
 
