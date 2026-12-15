@@ -87,6 +87,7 @@ L'application est ensuite accessible à l'adresse indiquée dans le terminal, pa
 src/
 ├── assets/        # Images et icônes (logos, flèches, étoiles, bannières)
 ├── components/    # Composants réutilisables (Header, Footer, Banner, Card, Collapse, Slideshow)
+├── data/          # Contenus fixes du site (aboutValues.js)
 ├── hooks/         # Hooks personnalisés de chargement des données (useLogements, useLogement)
 ├── pages/         # Pages de l'application (Home, LogementDetail, About, ErrorPage)
 ├── services/      # Requêtes vers l'API (api.js)
