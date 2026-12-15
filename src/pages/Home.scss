@@ -1,20 +1,22 @@
 @use '../styles/variables' as *;
 
-.home__cards {
-  margin: 22px 0;
+.home {
+  &__cards {
+    margin: 22px 0;
 
-  &-list {
+    @media (min-width: $breakpoint-desktop) {
+      margin: 43px 0 50px;
+    }
+  }
+
+  &__cards-list {
     list-style: none;
     display: grid;
     padding: 0;
     gap: 20px;
     margin: 0;
-  }
 
-  @media (min-width: $breakpoint-desktop) {
-    margin: 43px 0 50px;
-
-    &-list {
+    @media (min-width: $breakpoint-desktop) {
       background-color: #f6f6f6;
       padding: 56px 50px;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));

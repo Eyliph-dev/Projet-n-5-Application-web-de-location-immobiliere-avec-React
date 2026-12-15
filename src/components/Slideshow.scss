@@ -39,20 +39,20 @@
     top: 50%;
     transform: translateY(-50%);
 
-    &-icon {
-      width: 24px;
-
-      @media (min-width: $breakpoint-desktop) {
-        width: 96px;
-      }
-    }
-
     &--previous {
       left: 0;
     }
 
     &--next {
       right: 0;
+    }
+  }
+
+  &__arrow-icon {
+    width: 24px;
+
+    @media (min-width: $breakpoint-desktop) {
+      width: 96px;
     }
   }
 
