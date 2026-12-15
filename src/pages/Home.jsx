@@ -2,9 +2,11 @@ import Banner from '../components/Banner'
 import homePageBanner from '../assets/img-home-page-banner.jpg'
 import Card from '../components/Card'
 import './Home.scss'
-import logements from '../data/logements.json'
+import { useLogements } from '../hooks/useLogements'
 
 function Home() {
+  const { logements, isLoading, hasError } = useLogements()
+
   return (
     <div>
       <Banner
@@ -14,19 +16,27 @@ function Home() {
         overlay={0.6}
         shadow={true}
       />
-      <section className="home__cards">
-        <ul className="home__cards-list">
-          {logements.map((logement) => (
-            <li key={logement.id}>
-              <Card
-                id={logement.id}
-                title={logement.title}
-                cover={logement.cover}
-              />
-            </li>
-          ))}
-        </ul>
-      </section>
+      {isLoading && <p>Chargement des logements…</p>}
+      {hasError && (
+        <p role="alert">
+          Impossible de charger les logements. Réessayez plus tard.
+        </p>
+      )}
+      {!isLoading && !hasError && (
+        <section className="home__cards">
+          <ul className="home__cards-list">
+            {logements.map((logement) => (
+              <li key={logement.id}>
+                <Card
+                  id={logement.id}
+                  title={logement.title}
+                  cover={logement.cover}
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
   )
 }
