@@ -103,30 +103,30 @@
     @media (min-width: $breakpoint-desktop) {
       justify-content: flex-end;
     }
+  }
 
-    &-name {
-      color: $color-primary;
-      margin: 0;
-      font-size: 12px;
-      font-weight: 500;
-      width: min-content;
-      text-align: right;
+  &__host-name {
+    color: $color-primary;
+    margin: 0;
+    font-size: 12px;
+    font-weight: 500;
+    width: min-content;
+    text-align: right;
 
-      @media (min-width: $breakpoint-desktop) {
-        font-size: 18px;
-      }
+    @media (min-width: $breakpoint-desktop) {
+      font-size: 18px;
     }
+  }
 
-    &-picture {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      object-fit: cover;
+  &__host-picture {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
 
-      @media (min-width: $breakpoint-desktop) {
-        width: 64px;
-        height: 64px;
-      }
+    @media (min-width: $breakpoint-desktop) {
+      width: 64px;
+      height: 64px;
     }
   }
 
