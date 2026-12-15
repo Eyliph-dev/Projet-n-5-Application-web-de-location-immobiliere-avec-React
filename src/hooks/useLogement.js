@@ -13,9 +13,8 @@ export function useLogement(id) {
         // On essaie de récupérer les données
         const data = await getLogementById(id)
         setLogement(data)
-      } catch (error) {
-        // Si ça échoue, on arrive ici
-        console.error(error)
+      } catch {
+        // Id inconnu ou API injoignable : la page redirigera vers la 404
         setHasError(true)
       } finally {
         // Dans tous les cas, le chargement est terminé
