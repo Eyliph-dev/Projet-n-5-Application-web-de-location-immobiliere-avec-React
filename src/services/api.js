@@ -10,3 +10,14 @@ export async function getLogements() {
 
   return response.json()
 }
+
+// Récupération des données d'un logement précis
+export async function getLogementById(id) {
+  const response = await fetch(`${API_URL}/${id}`)
+
+  if (!response.ok) {
+    throw new Error(`Erreur ${response.status}`)
+  }
+
+  return response.json()
+}
